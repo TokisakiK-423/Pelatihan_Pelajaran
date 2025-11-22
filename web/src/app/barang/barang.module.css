@@ -1,0 +1,70 @@
+.header{
+    background-color: #a51c31;
+    padding: 10px;
+    /* height: 150px; */
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+.content{
+    padding: 20px;
+    line-height: 20px;
+}
+
+.footer{
+    background-color: #a51c31;
+    padding: 20px 10px;
+    color: #fff;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    /* position: relative; atau cukup hapus baris position + bottom */
+}
+.btn_edit, .btn_delete {
+    padding: 10;
+    cursor: pointer;
+    margin: 0 5px;
+    border: 1px solid #d3d3d3;
+}
+.btn_edit{
+    background-color: #fff;
+}
+.btn_delete{
+    background-color: #a51c31;
+}
+.label{
+    margin-bottom: 10px;
+}
+.btn_save {
+  background-color: #e9ffe9; /* hijau muda, bisa diganti */
+  border: none;
+  padding: 6px;
+  margin-right: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn_cancel {
+  background-color: #ffe9e9; /* merah muda */
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+/* Opsional: Untuk responsivitas horizontal */
+@media (max-width: 640px) {
+  .scrollableTable {
+    overflow-x: auto;
+  }
+}
+.scrollableTable {
+    max-height: calc(100vh - 200px); /* 200px = header + footer */
+    overflow-y: auto;
+}
